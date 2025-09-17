@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<recordtable
+embeddedrepository="False"
+id="20d9d606-0d0b-46bc-9697-cc1728579181"
+mode="Mobile">
+	<repeatcount>
+		1
+	</repeatcount>
+	<turbomode>
+		False
+	</turbomode>
+	<genreport>
+		True
+	</genreport>
+	<speedfactor>
+		1
+	</speedfactor>
+	<useDefaultItemLogging>
+		True
+	</useDefaultItemLogging>
+	<codegen
+	classname="Recording1"
+	namespace="iOS_05062024">
+	</codegen>
+	<variables>
+	</variables>
+	<recorditems>
+	</recorditems>
+	<repository
+	id="771c83ee-2c00-41bd-8012-7d90d5e77534"
+	name="iOS_05062024Repository"
+	relativepath="iOS_05062024Repository.rxrep">
+		<codegen
+		classname="iOS_05062024Repository"
+		namespace="iOS_05062024">
+		</codegen>
+		<rootfolder
+		id="bdc95a35-3643-4b67-b22d-164930dc00e3"
+		name="_rootdummy_">
+		</rootfolder>
+	</repository>
+	<usercodefile
+	lang="CSharp">
+		Recording1.UserCode.cs
+	</usercodefile>
+	<references>
+	</references>
+</recordtable>

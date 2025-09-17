@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<modulegroupdoc>
+  <testsuiteentryhierarchy>
+    <flatlistofchildren>
+      <modulegroups
+      name="iOS_05062024"
+      id="521da33f-2090-4e10-8d46-1b85031c44f5"/>
+    </flatlistofchildren>
+    <childhierarchy>
+      <modulegroups
+      name="iOS_05062024"
+      id="521da33f-2090-4e10-8d46-1b85031c44f5"/>
+    </childhierarchy>
+  </testsuiteentryhierarchy>
+</modulegroupdoc>

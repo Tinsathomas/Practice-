@@ -1,0 +1,11 @@
+﻿<Properties>
+  <Array name="active">
+    <Element value="iOS_05062024.rxtst" />
+  </Array>
+  <Array name="bookmarks" />
+  <Array name="files">
+    <Element value="iOS_05062024.rxtst" />
+    <Element value="Recording1.rxrec" />
+  </Array>
+  <Properties name="projectSavedData" />
+</Properties>
